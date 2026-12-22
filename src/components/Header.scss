@@ -1,0 +1,30 @@
+@use "../styles/variables" as *;
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: $content-width;
+    height: $header-height;
+    margin: 0 auto;
+
+    &__logo img {
+        display: block;
+    }
+
+    &__nav {
+        display: flex;
+        gap: 57px; // à vérifier dans Figma
+
+        a {
+            color: $color-black;
+            text-decoration: none;
+            font-size: 24px; // à vérifier dans Figma
+
+            &.active {
+                text-decoration: underline;
+            }
+        }
+    }
+}

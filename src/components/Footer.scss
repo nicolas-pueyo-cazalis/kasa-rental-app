@@ -1,0 +1,20 @@
+@use "../styles/variables" as *;
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px; // à vérifier dans Figma
+    padding: 40px 0; // à vérifier dans Figma
+    background: $color-black;
+    color: $color-white;
+
+    &__logo {
+        height: 40px; // à vérifier dans Figma
+    }
+
+    p {
+        margin: 0;
+        font-size: 16px; // à vérifier dans Figma
+    }
+}
